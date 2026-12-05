@@ -133,6 +133,13 @@
   .app .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
   .app.wide{grid-column:1/-1}
   .app.wide p{max-width:760px}
+  .app .store{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;margin-top:18px;background:var(--text);color:var(--bg);border-radius:12px;padding:9px 18px 9px 14px;min-height:48px;text-decoration:none;transition:transform .15s,box-shadow .15s}
+  .app .store:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,.35)}
+  .app .store svg{width:22px;height:22px;flex:none}
+  .app .store small{display:block;font-size:11px;line-height:1.1;opacity:.8}
+  .app .store strong{display:block;font-size:16px;line-height:1.15;font-weight:600}
+  .chip.launch{border:1px solid rgba(111,207,151,.45);color:var(--ok);background:rgba(111,207,151,.08);display:inline-flex;align-items:center;gap:6px}
+  .chip.launch::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
   .app-links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line-soft);font-family:var(--mono);font-size:12.5px}
   .app-links a{color:var(--accent);display:inline-flex;align-items:center;gap:6px}
   .app-links a::after{content:"↗";font-size:11px;opacity:.7}
@@ -445,7 +452,7 @@
         <div class="app">
           <div class="icon img"><img src="img/apps/jarl.png" alt="Jarl app icon" width="64" height="64"></div>
           <h4>Jarl: Strength after 50</h4>
-          <div class="sub">iOS · New release in App Store review</div>
+          <div class="sub">iOS · iPhone and iPad</div>
           <p>A calm, no-nonsense strength programme for men over 50 — full-body trainings that build and keep muscle, with plain explanations and recovery that respects your age.</p>
           <ul class="feats">
             <li>Full-body trainings of 20–60 minutes, 2–6 days a week</li>
@@ -453,7 +460,11 @@
             <li>Apple Health: heart rate, resting pulse, HRV and VO₂ max, plus live pulse from a watch or chest strap</li>
             <li>On-device AI coach; no accounts, ads or trackers — data stays on the iPhone</li>
           </ul>
-          <div class="chips"><span class="chip">iOS</span><span class="chip">Apple Health</span><span class="chip">Subscription</span><span class="chip review">In App Store review</span></div>
+          <div class="chips"><span class="chip">iOS</span><span class="chip">Apple Health</span><span class="chip">Subscription</span><span class="chip launch">Available on the App Store</span></div>
+          <a class="store" href="https://apps.apple.com/app/id6819707620" target="_blank" rel="noopener" aria-label="Download on the App Store">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 4.5a1 1 0 0 1 1 1v6.09l2.3-2.3a1 1 0 1 1 1.4 1.42l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.42l2.3 2.3V7.5a1 1 0 0 1 1-1Z"/></svg>
+            <span><small>Download on the</small><strong>App Store</strong></span>
+          </a>
           <div class="app-links">
             <a href="https://vidarmar.github.io/garpur-jarl/" target="_blank" rel="noopener">About Jarl</a>
             <a href="https://vidarmar.github.io/garpur-jarl/support.html" target="_blank" rel="noopener">Support</a>
@@ -472,7 +483,11 @@
             <li>Apple Health: heart rate, HRV, VO₂ max and sleep, plus live pulse from a watch or chest strap</li>
             <li>On-device AI coach; no accounts, ads or trackers — data stays on the iPhone</li>
           </ul>
-          <div class="chips"><span class="chip">iOS</span><span class="chip">Apple Health</span><span class="chip">Subscription</span><span class="chip review">In App Store review</span></div>
+          <div class="chips"><span class="chip">iOS</span><span class="chip">Apple Health</span><span class="chip">Subscription</span><span class="chip launch">Available on the App Store</span></div>
+          <a class="store" href="https://apps.apple.com/app/id6827996720" target="_blank" rel="noopener" aria-label="Download on the App Store">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 4.5a1 1 0 0 1 1 1v6.09l2.3-2.3a1 1 0 1 1 1.4 1.42l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.42l2.3 2.3V7.5a1 1 0 0 1 1-1Z"/></svg>
+            <span><small>Download on the</small><strong>App Store</strong></span>
+          </a>
           <div class="app-links">
             <a href="https://vidarmar.github.io/vitalher/" target="_blank" rel="noopener">About VitalHer</a>
             <a href="https://vidarmar.github.io/vitalher/support.html" target="_blank" rel="noopener">Support</a>
